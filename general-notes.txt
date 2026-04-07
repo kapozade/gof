@@ -1,0 +1,7 @@
+GoF Notları:
+
+1. Singleton mantığı: Büyük bir projede bir nesneden birden çok kez üretilmesinin önüne geçmek için üretilmiştir. 1 tane logger var ve falzlası kimse tarafından üretilemez. Kullanıcılar instancelar ile bu loggerlara erişir ve ortak kullanılmalıdır. Dışarıdan logger üretilmesin diye constractor private tanımlı olur.
+2. Thread-safe: Bir threadi aynı anda birden çok kişi kullandığında oluşturulmaması gereken miktarda instance oluşturulabilir. Bunun önünne geçmek için Lazy<T> kullanılır. Lazy<T>, ilk ihtiyaç anında güvenli şekilde instance’ı oluşturur.
+3. Factory Method: Örneğin; new ile her yerde aynı şeyleri tekrar tekrar tanımlamak yerine o anki senaryo gereksinimlerine bağlı olarak nesneler üretilir. Gereksiz tanımlamadan kaçınılmış olur. Ör: Kullanıcı seçimine göre ödeme, kullanıcı seçimine göre kargo, dosya uzantısına göre parser, depoya göre stok tipi… Nesne türleri değişse de senaryoyu oluşturan kod aynı kalır. (Bizim şeklin alanını hesaplayacak ödevimizde bu method kullanılabilir.) Bu şekilde yeni tür eklemek kolaylaşır.
+4.  
+
