@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shape Area Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Şekil Alan Hesaplama</h1>
+
+        <label for="shapeSelect">Şekil seçin:</label>
+        <select id="shapeSelect">
+            <option value="">-- Seçiniz --</option>
+            <option value="circle">Circle</option>
+            <option value="square">Square</option>
+            <option value="triangle">Triangle</option>
+        </select>
+
+        <div id="inputArea"></div>
+
+        <button id="calculateBtn">Alanı Hesapla</button>
+
+        <div id="resultBox" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
